@@ -47,7 +47,8 @@ Key packages: pandas, numpy, scikit-learn (logistic regression: liblinear lasso 
 
 `data/ECG_MODEL_ready_FINAL_with_StratFold_545features.csv.gz` — gunzip before use:
 ```
-gunzip ECG_MODEL_ready_FINAL_with_StratFold_545features.csv.gz
+gunzip ECG_MODEL_ready_FINAL_with_StratFold_545features.csv.gz or 
+https://drive.google.com/file/d/1O3ksvKqUE8-Yjrk6GT43XZUWL0veRS3G/view?usp=sharing. If anyone wants to access this link, contact soheleee02@gmail.com
 ```
 Column groups: 545 feature columns + `ECG_ID`, `patient_id`, `strat_fold` + 7 `Disease_*` label columns (`Disease_MI` is the binary target; 3,890 positives = 19.2%).
 
