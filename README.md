@@ -45,12 +45,15 @@ Key packages: pandas, numpy, scikit-learn (logistic regression: liblinear lasso 
 
 ## 3. Data files
 
-`data/ECG_MODEL_ready_FINAL_with_StratFold_545features.csv.gz` — gunzip before use:
-```
-gunzip ECG_MODEL_ready_FINAL_with_StratFold_545features.csv.gz or 
-https://drive.google.com/file/d/1O3ksvKqUE8-Yjrk6GT43XZUWL0veRS3G/view?usp=sharing. If anyone wants to access this link, contact soheleee02@gmail.com
-```
-Column groups: 545 feature columns + `ECG_ID`, `patient_id`, `strat_fold` + 7 `Disease_*` label columns (`Disease_MI` is the binary target; 3,890 positives = 19.2%).
+Due to GitHub file size limits, the processed feature matrix (ECG_MODEL_ready_FINAL_with_StratFold_545features.csv.gz) is hosted externally on Google Drive:
+• Download link: https://drive.google.com/file/d/1O3ksvKqUE8-Yjrk6GT43XZUWL0veRS3G/view?usp=sharing
+(If you need access permissions or help with this link, contact soheleee02@gmail.com.)
+Once downloaded into the data/ directory, decompress the archive before running the scripts:
+bash
+gunzip data/ECG_MODEL_ready_FINAL_with_StratFold_545features.csv.gz
+Use code with caution.
+Column groups: 545 feature columns + ECG_ID, patient_id, strat_fold + 7 Disease_* label columns (Disease_MI is the binary target; 3,890 positives = 19.2%).
+
 
 Labels follow the official PTB-XL rule: the highest-likelihood *diagnostic* SCP statement mapped through `scp_statements.csv` (`diagnostic_class` ∈ NORM/CD/STTC/MI/HYP), restricted to age 18–89 (20,970 records; 660 removed by the beat-detection QC).
 
