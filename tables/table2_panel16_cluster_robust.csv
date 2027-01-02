@@ -1,0 +1,17 @@
+no,Feature,Category,OR,CI_low,CI_high,p_cluster_robust
+1,III_QRS_Net_Area,QRS,2.353,2.101,2.637,<0.001
+2,Leads_With_T_Inversion,T-Wave,1.341,1.269,1.416,<0.001
+3,aVF_R_Amplitude,QRS,0.302,0.267,0.343,<0.001
+4,III_Q_Amplitude,QRS,0.732,0.695,0.771,<0.001
+5,Corr_I_II,Inter-lead,0.676,0.636,0.719,<0.001
+6,Ratio_V5_V2,Inter-lead,0.802,0.758,0.849,<0.001
+7,V4_R_Amplitude,QRS,0.904,0.845,0.968,0.004
+8,Frontal_QRS_Axis_Degrees,Inter-lead,0.745,0.684,0.811,<0.001
+9,aVR_P_Amplitude,P-Wave,1.217,1.152,1.286,<0.001
+10,II_QRS_Onset_Rel_R,QRS,1.33,1.254,1.411,<0.001
+11,aVL_Q_Amplitude,QRS,0.802,0.763,0.843,<0.001
+12,V4_Hjorth_Mobility,Signal dynamics,0.703,0.658,0.75,<0.001
+13,V6_T_Wave_Slope,T-Wave,0.599,0.556,0.645,<0.001
+14,aVL_QRS_Duration_Extended,QRS,1.506,1.389,1.634,<0.001
+15,II_Hjorth_Mobility,Signal dynamics,1.331,1.251,1.415,<0.001
+16,aVL_QRS_Offset_Rel_R_Extended,QRS,0.687,0.624,0.757,<0.001

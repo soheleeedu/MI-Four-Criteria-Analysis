@@ -1,0 +1,6 @@
+Audit item,Count
+Assigned MI records,3890
+Records with >1 original diagnostic superclass,4727
+Assigned-MI records also carrying non-MI superclass annotation,1489
+Patients with both MI and non-MI assigned records,324
+Patient overlap between any pair of splits,0

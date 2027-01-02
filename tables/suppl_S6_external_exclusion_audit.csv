@@ -1,0 +1,12 @@
+Item,Count
+CPSC-Extra records downloaded,3453
+Main extraction failures,4
+>=2 leads with zero valid beats,3
+Total documented exclusions (manuscript: 7),7
+Analyzable records,3446
+MI-code records,1511
+  - acute-pattern (generic+anterior codes),343
+  - old-MI code,1168
+Same-source controls,1935
+[Sensitivity] strict HR-filter cohort,3276
+  - excluded by HR-consistency filter,173

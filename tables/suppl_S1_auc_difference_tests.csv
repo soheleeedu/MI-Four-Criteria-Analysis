@@ -1,0 +1,5 @@
+Test,Result,Status
+Old manuscript DeLong (erroneous),"z=1.40, p=0.161",inconsistent - removed
+Corrected record-level DeLong,"z=7.693, p=1.44e-14",secondary (repeated records)
+"Patient-level paired bootstrap, 10000 reps","diff 0.079 (0.057-0.100), p=0.0002",PRIMARY internal
+"External same-source contrast, 5000 reps","diff 0.075 (0.062-0.089), p=0.0004",PRIMARY external

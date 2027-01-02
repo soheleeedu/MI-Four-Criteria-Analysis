@@ -1,0 +1,9 @@
+Model,Internal_AUC,External_same_source_AUC,CI_low,CI_high,External_AP
+"Panel (16, final; exact frozen)",0.792,0.738,0.722,0.755,0.693
+"Panel 20 (frozen weight file panel20_new_weights.json)",0.792,0.756,0.739,0.771,0.709
+"Panel 25 (frozen weight file panel25_new_weights.json)",0.799,0.759,0.742,0.775,0.714
+"Panel 50 (frozen weight file panel50_new_weights.json)",0.841,0.792,0.776,0.807,0.749
+"Panel 20 (top-20 before FDR; unpenalised refit, revised Suppl. Table S4)",0.792,0.739,0.723,0.755,0.694
+"Panel 25 (unpenalised refit, revised Suppl. Table S4)",0.799,0.740,0.724,0.756,0.694
+"Panel 50 (unpenalised refit, revised Suppl. Table S4)",0.841,0.788,0.773,0.803,0.734
+Full comparator (276 inputs; exact frozen),0.871,0.813,0.798,0.828,0.773

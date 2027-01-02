@@ -1,0 +1,17 @@
+{
+  "features": 545,
+  "eligible": 531,
+  "lasso_survivors": 276,
+  "elastic_net_nonzero": 273,
+  "youden_threshold": 0.19085713250841085,
+  "panel_auc": 0.7924524711210917,
+  "full_auc": 0.8711819894570575,
+  "calibration_slope": 0.8656187613152825,
+  "calibration_intercept": -0.14591151409182349,
+  "reference": {
+    "panel_auc": 0.79245,
+    "full_auc": 0.87118,
+    "threshold": 0.191,
+    "slope": 0.866
+  }
+}

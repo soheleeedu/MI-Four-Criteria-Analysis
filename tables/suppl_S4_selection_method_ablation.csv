@@ -1,0 +1,6 @@
+Selection method (16 features),fold10_AUC,overlap_with_final_panel
+Four-criteria final panel,0.792,16
+Lasso |coef| top-16,0.792,11
+Elastic-net |coef| top-16,0.793,10
+Univariate |z| top-16,0.804,6
+Univariate |log(OR)| top-16,0.795,4

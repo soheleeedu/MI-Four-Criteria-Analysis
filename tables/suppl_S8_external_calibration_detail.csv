@@ -1,0 +1,8 @@
+Calibration metric (assessment only),Panel 16,Full 276
+Calibration slope (95% CI),0.568 (0.516-0.621),0.516 (0.476-0.557)
+"Calibration intercept, joint (95% CI)",0.554 (0.450-0.658),-0.263 (-0.341 to -0.185)
+Calibration-in-the-large (95% CI),1.154 (1.072-1.235),-0.281 (-0.374 to -0.187)
+ECE (10 quantile bins),0.176,0.082
+MCE (10 quantile bins),0.261,0.129
+Mean predicted probability,0.263,0.475
+Observed prevalence,0.438,0.438

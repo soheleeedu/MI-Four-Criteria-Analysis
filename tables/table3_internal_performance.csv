@@ -1,0 +1,9 @@
+Metric,Full comparator (276 inputs),16-feature panel
+AUC-ROC (95% CI),0.871 (0.851-0.890),0.792 (0.765-0.819)
+Average precision (95% CI),0.624 (0.570-0.678),0.496 (0.441-0.555)
+Sensitivity at Youden 0.191 (95% CI),-,0.671 (0.619-0.720)
+Specificity at Youden 0.191 (95% CI),-,0.776 (0.755-0.798)
+F1 at Youden threshold,-,0.501
+Brier (95% CI),-,0.119 (0.109-0.130)
+Calibration slope (95% CI),-,0.866 (0.758-0.987)
+Calibration intercept (95% CI),-,-0.146 (-0.342 to 0.063)

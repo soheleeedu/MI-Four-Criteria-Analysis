@@ -1,0 +1,3 @@
+Cohort,Panel_AUC,Full_AUC,Raw_ratio_pct,Chance_corrected_pct
+Internal (fold 10),0.792,0.871,0.91,0.788
+External same-source,0.738,0.813,0.908,0.76

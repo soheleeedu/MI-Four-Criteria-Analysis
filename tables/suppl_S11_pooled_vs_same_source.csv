@@ -1,0 +1,6 @@
+Metric,Old pooled (n=5446),New same-source (n=3446)
+Panel 16 AUC,0.730 (0.714-0.744),0.738 (0.722-0.755)
+Full 276 AUC,0.808 (0.795-0.822),0.813 (0.798-0.828)
+External AUC cost (full-panel),0.079,0.075 (0.062-0.089)
+Acute-pattern panel AUC,0.751 (n=345),0.760 (n=343)
+Old-MI panel AUC,0.723 (n=1166),0.732 (n=1168)

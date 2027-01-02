@@ -1,0 +1,5 @@
+Split,Folds,Records,Patients,MI_n,MI_pct
+Training,1-8,16215,14187,3144,19.4
+Threshold selection,9,2035,1829,372,18.3
+Test (held-out),10,2060,1807,374,18.2
+Total,1-10,20310,17823,3890,19.2

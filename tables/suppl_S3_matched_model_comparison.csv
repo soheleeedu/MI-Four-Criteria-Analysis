@@ -1,0 +1,4 @@
+Fitting condition (both feature sets),Full_AUC,Panel16_AUC,Difference
+"Elastic net, balanced class weights",0.871,0.795,0.076
+"Elastic net, unweighted",0.869,0.793,0.076
+"Unpenalized logistic, unweighted",0.869,0.792,0.077
